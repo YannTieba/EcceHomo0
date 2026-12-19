@@ -1,4 +1,6 @@
-## Profil public de Yann Tieba - Développeur indépendant - @obany
+## Profil public de Yann Tieba - Développeur indépendant
+
+@obany
 
 <!--
 **EcceHomo0/EcceHomo0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
