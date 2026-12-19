@@ -2,8 +2,8 @@
 
 Conception et développement d'applications et de sites web sur mesure, à Toulouse.
 
-- 🌐 Site : [obany.fr](https://obany.fr)
-- 🏢 Activité professionnelle : [@obany-dev](https://github.com/obany-dev)
+- 🌐 Site officiel: [obany.fr](https://obany.fr)
+- 🏢 GitHub professionnel : [@obany-dev](https://github.com/obany-dev)
 - ✉️ Contact : yann.tieba@obany.fr
 
 ### Technologies
